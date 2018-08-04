@@ -61,7 +61,7 @@ Si detectas algún problema, incluso si es de tipo administrativo, deberás hace
 
 #### Apelación a recorrecciones
 
-Si no estás de acuerdo con la recorrección deberás esperar hasta el día 10 de julio para corregir tu nota. Ese día será la recorrección final de todas las evaluaciones del curso.
+Si no estás de acuerdo con la recorrección exisitirá una instancia adicional donde los profesores podrán evaluar tu recorrección. 
 
 ### Cómo pedir ayuda
 
