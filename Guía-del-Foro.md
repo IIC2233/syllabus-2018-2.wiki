@@ -12,7 +12,7 @@ Antes de postear:
 * Escribe una entrada **explicando bien el problema o pregunta**.
 * Publícala.
 
-Una vez resuelto el problema, **dar las gracias** y **cerrar la issue**.
+Una vez resuelto el problema, **dar las gracias**. Los ayudantes mantendrán tu _issue_ abierta por un tiempo hasta que deje de ser contingente.
 
 
 ## [Etiquetas](../labels)
