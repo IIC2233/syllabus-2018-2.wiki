@@ -29,11 +29,11 @@ Además existen un coordinador general, Hernán Valdivieso ([@hernan4444](https:
 
 Este curso sigue la modalidad de *"Flipped Classroom"*. En la práctica esto significa que cada estudiante deberá estudiar los contenidos antes de las clases y en las cátedras se tienen actividades donde se resuelven dudas con los ayudantes y el profesor. También habrán controles sobre la materia o lecturas anexas.
 
-Antes de cada clase se publicará una lista de alumnos con puestos designados y grupos armados de hasta dos personas. Cada estudiante deberá trabajar en el puesto que se le designó y con la pareja que se indicó, sin posibilidad de armar o deshacer parejas. Sólo se podrán deshacer parejas si una de las partes no asiste a clases.
+Antes de cada clase se publicará una lista de alumnos con puestos designados y grupos armados de hasta dos personas. Cada estudiante deberá trabajar en el puesto que se le designó.
 
-Durante la clase se pasará asistencia. Cada alumno es responsable de verificar que su asistencia esté ingresada antes de retirarse de la sala, **no se recibirán reclamos posteriores**.
+Durante la clase se pasará asistencia. Cada alumno es responsable de verificar que su asistencia esté ingresada antes de retirarse de la sala, pues **no se recibirán reclamos posteriores**.
 
-Cada grupo deberá entregar su trabajo antes de la hora indicada, que generalmente es 16:20.
+Cada grupo deberá entregar su trabajo antes de la hora indicada, que es a las 16:40.
 
 ### Modalidad de entrega de actividades y tareas
 
@@ -47,7 +47,7 @@ Esto depende del tipo de evaluación:
 
 #### AC's y Tareas
 
-Poco después del término del plazo de entrega verás una issue en tu repositorio privado indicando qué commit es el que se revisará para esa entrega. No la borres ni la cierres.
+Poco después del término del plazo de entrega verás una issue en tu repositorio privado indicando qué commit es el que se revisará para esa entrega. No la borres, no la cierres, ni respondas en ella.
 
 Cuando se publiquen las notas, verás un post adicional en esa issue indicando tu nota desglosada según pauta con algunos comentarios. Si detectas algún problema, incluso si es de tipo administrativo, deberás hacer una recorrección. Estas se realizan a través de [este formulario](https://iic2233.github.io/recorreccion/). Tienes que recorregir en el plazo ya que no se aceptarán reclamos posteriores.
 
@@ -61,7 +61,7 @@ Si detectas algún problema, incluso si es de tipo administrativo, deberás hace
 
 #### Apelación a recorrecciones
 
-Si no estás de acuerdo con la recorrección exisitirá una instancia adicional donde los profesores podrán evaluar tu recorrección. 
+Si no estás de acuerdo con la recorrección exisitirá una instancia adicional donde los profesores podrán evaluar tu recorrección.
 
 ### Cómo pedir ayuda
 
