@@ -89,3 +89,7 @@ sudo apm install atom-beautify
 Lo principal es saber abrir la Paleta de Comandos con `CTRL+SHIFT+P` (`⌘+SHIFT+P` en macOS) porque aquí podemos ejecutar casi todos los comandos disponibles buscándolos como texto.
 
 Para ejecutar un archivo `.py` tienes que presionar `CTRL+SHIFT+B` en Windows, `CTRL+I` en Linux o `⌘+I` en macOS.
+
+## [Sublime Text 3](https://www.sublimetext.com/)
+
+Puedes seguir [esta excelente guía](https://realpython.com/setting-up-sublime-text-3-for-full-stack-python-development/) para personalizar ST3 con las cosas más importantes para Python3
