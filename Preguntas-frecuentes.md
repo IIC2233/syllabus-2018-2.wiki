@@ -54,4 +54,4 @@
 
 * **Mi caso no aparece descrito acá**
 
-  * Puedes escribirnos a [ayudantesiic2233@gmail.com](mailto:ayudantesiic2233@gmail.com).
+  * Puedes escribirnos a [iic2233@ing.uc.cl](mailto:iic2233@ing.uc.cl).
