@@ -14,7 +14,7 @@
 
 * **Mi computador se murió y llevará un par de semanas arreglarlo, ¿Qué hago?**
 
-  * Debes enviar un correo a [ayudantesiic2233@gmail.com](mailto:ayudantesiic2233@gmail.com). Ten en cuenta que si no mandas tu caso con suficiente antelación será difícil tener una solución para el día de la actividad.
+  * Debes enviar un correo a [iic2233@ing.uc.cl](mailto:iic2233@ing.uc.cl). Ten en cuenta que si no mandas tu caso con suficiente antelación será difícil tener una solución para el día de la actividad.
 
 * **Se me olvidó traer mi computador, ¿Puedo trabajar con algún compañero en la actividad?**
 
