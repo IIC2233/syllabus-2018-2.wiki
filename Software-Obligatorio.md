@@ -142,6 +142,12 @@ Brew nos dará una mano (el archivo es pesado y toma un tiempo en instalarse):
 brew install pyqt5 --with-python3
 ```
 
+Sin embargo, si el método no parece funcionar, siempre puedes intentar:
+
+```
+pip3 install pyqt5
+```
+
 ## Configuración de PyQt5
 
 Solo tenemos que revisar que podamos importarlo para verificar que se instaló correctamente:
